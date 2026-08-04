@@ -1,0 +1,4 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/migrations/001-init.sql
+      relativeToChangelogFile: false
